@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   </head>
+<body>
+<div style="display: flex;justify-content: center;align-items: center;height: 100vh;">
+    <div>
+        <div id="redsignalid" style=" height: 100px;width: 100px;border-radius: 50%; background-color: red;border: 10px solid black;"></div>
+        <br>
+        <div id="orangesignalid" style=" height: 100px;width: 100px;border-radius: 50%; background-color: rgb(172, 85, 10);border: 10px solid black;"></div>
+        <br>
+        <div id="greensignalid" style=" height: 100px;width: 100px;border-radius: 50%;background-color: rgb(18, 33, 18);border: 10px solid black;"></div>
+        
+    </div>
+    <div style="display: flex;flex-direction: column;height: 30vh;justify-content: space-between;margin-top: 10px;margin-left: 40px;">
+     <button onclick="stop()" style="padding: 10px 30px;background-color: red;font-size: 20px;border-radius: 5px;">stop</button>   
+      <button onclick="ready()" style="padding: 10px 30px;background-color: rgb(172, 85, 10);font-size: 20px;border-radius: 5px;">ready</button>   
+      <button onclick="go()" style="padding: 10px 30px;background-color: rgb(18, 33, 18);font-size: 20px;border-radius: 5px;">go</button>   
+    </div>
+</div>
+<script>
+    let redlight=document.getElementById("redsignalid");
+     let readylight=document.getElementById("orangesignalid"); 
+     let greenlight=document.getElementById("greensignalid");
+
+     function stop(){
+        redlight.style.backgroundColor="red";
+          readylight.style.backgroundColor="grey";
+            greenlight.style.backgroundColor="grey"; }
+
+            function ready(){
+        redlight.style.backgroundColor="grey";
+          readylight.style.backgroundColor="orange";
+            greenlight.style.backgroundColor="grey"; }
+
+            function go(){
+        redlight.style.backgroundColor="grey";
+          readylight.style.backgroundColor="grey";
+            greenlight.style.backgroundColor="green"; }
+
+
+
+</script>
+</body>
+</html>

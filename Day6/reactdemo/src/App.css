@@ -1,0 +1,10 @@
+.main-heading{
+    color: pink; background-color: black;
+   
+}
+.heading{
+    color: rgb(234, 234, 243);background-color: rgb(218, 41, 41);font-size: 30px;
+}
+.button{
+    background-color: aqua;color: black;padding: 20px;border-radius: 15px;font-size: 30px;
+}

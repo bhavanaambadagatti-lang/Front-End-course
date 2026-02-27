@@ -1,0 +1,20 @@
+selector{
+    property:values   
+}
+.heading {
+    background-color: red;
+    color:brown;
+    text-align: center;
+}
+
+.submit{
+    background-color: rgb(46, 32, 71);
+    color:rgb(28, 175, 106);
+    text-align: center;
+    .heading{
+        background-color: rgb(63, 45, 45);
+     color:brown;
+     text-align:end; 
+    }
+}
+    

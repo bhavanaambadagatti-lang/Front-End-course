@@ -1,0 +1,42 @@
+selector{
+    property:value
+}
+.main-heading{
+color:white;
+background-color:black;
+padding: 20px;
+border: 10px dashed black
+border-radius: 20px;
+
+}
+.button.style{
+    text-align: center;
+    background-color: green;
+    color:red
+}
+.button-1{
+    margin-top: 20px;
+    padding: 8px;
+    border: 10px dotted red;
+}
+.bg-image{
+    background-image: url("https://image-us.samsung.com/us/smartphones/galaxy-s23-ultra/images/gallery/Red/1.jpg");
+    height: 100vh;
+    width: 130vh;
+    text-align: center;
+    color: red;
+    opacity: 0.4;
+    padding-top: 30px;
+    font-size: 50px;
+    background-size: cover;
+}
+.anobane-style{
+    background-color: aqua;
+    margin-left: 50%;
+    margin-right: 50%;
+    border-radius: 20px;
+
+}
+.phone-name{
+    color: brown;
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    
+<style>
+    .blackcar{
+      animation: redcarddesign 5s ease-in-out  infinite alternate ;
+    }
+
+
+    @keyframes redcarddesign {
+      0%{
+        transform: translate(0%);
+      }
+   
+      100%{
+        transform: translate(150% ,0%);
+      }
+    }
+
+
+   .downcar{
+      animation: downcarddesign 5s ease-in-out  infinite alternate ;
+    }
+
+
+    @keyframes downcarddesign {
+      0%{
+        transform: translate(0%);
+      }
+   
+      100%{
+        transform: translate(150% ,70%);
+      }
+    }
+
+
+
+.jumpcar{
+      animation: jumpcarddesign 5s ease-in-out  infinite alternate ;
+    }
+
+
+    @keyframes jumpcarddesign{
+      0%{
+        transform: translate(0%);
+      }
+   
+      100%{
+        transform: translate(150% ,-70%);
+      }
+    }
+
+    
+
+
+
+  </style>
+</head>
+<body>
+
+    <div ></div>
+  <img id="carid" src="https://cdn.vectorstock.com/i/1000v/37/29/cheerful-cartoon-red-car-vector-5623729.jpg" alt=""  style="height: 30vh; width: 50vw;"  class="blackcar">
+
+  <div>
+    <button onclick="Jump()" >Jump</button>
+    <button  onclick="normal()">Normal</button>
+    <button onclick="Down()">Down</button>
+  </div>
+
+  <script>
+    let carimgelement= document.getElementById("carid");
+    function Jump() {
+    
+      carimgelement.classList.remove("blackcar")
+      carimgelement.classList.remove("downcar")
+      carimgelement.classList.add("jumpcar")
+    }
+
+
+    function normal() {
+    
+      carimgelement.classList.add("blackcar")
+      carimgelement.classList.remove("downcar")
+      carimgelement.classList.remove("jumpcar")
+    }
+
+
+     function Down() {
+    
+      carimgelement.classList.remove("blackcar")
+      carimgelement.classList.add("downcar")
+      carimgelement.classList.remove("jumpcar")
+    }
+
+
+
+
+  </script>
+
+
+</body>
+</html>
